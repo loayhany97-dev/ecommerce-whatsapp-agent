@@ -13,7 +13,7 @@ backend/            Official FastAPI store (main.py, models.py, database.py, sch
 tools.py            10 typed, documented tools (HTTP calls to the backend)
 agent.py            Gemini chat sessions per phone number (sessions_customer)
 bot.py              Live WhatsApp bot (QR login via neonize)
-chat_simulate.py    Terminal simulator (simulate_chat.py is an alias)
+chat_simulate.py    Terminal simulator
 ```
 
 ## Setup
